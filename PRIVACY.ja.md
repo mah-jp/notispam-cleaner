@@ -1,6 +1,6 @@
 # プライバシーポリシー — NotiSpam Cleaner
 
-最終更新日: 2026-05-28
+最終更新日: 2026-11-28
 
 NotiSpam Cleaner（以下、「本拡張機能」）は、ユーザーのプライバシーを最優先に設計されています。本プライバシーポリシーでは、本拡張機能におけるユーザーデータの取り扱いについて説明します。
 
@@ -36,4 +36,6 @@ NotiSpam Cleaner（以下、「本拡張機能」）は、ユーザーのプラ�
 
 ## 6. お問い合わせ
 プライバシーに関するご質問やご意見がございましたら、以下までご連絡ください。
+- 運営・提供元: UBIQUN LAB (https://ubiqun.com/)
+- メールアドレス: contact@ubiqun.com
 - サポート窓口（GitHub Issues）: https://github.com/mah-jp/notispam-cleaner/issues

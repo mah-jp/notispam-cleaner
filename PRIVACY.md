@@ -1,6 +1,6 @@
 # Privacy Policy — NotiSpam Cleaner
 
-Last Updated: 2026-05-28
+Last Updated: 2026-11-28
 
 NotiSpam Cleaner (referred to as "this extension") is designed with a privacy-first approach. This Privacy Policy describes how we handle user data.
 
@@ -36,4 +36,6 @@ We may update this Privacy Policy from time to time to reflect changes in our fu
 
 ## 6. Contact & Support
 If you have any questions or feedback regarding privacy, feel free to contact us:
+- Publisher: UBIQUN LAB (https://ubiqun.com/)
+- Email: contact@ubiqun.com
 - Support Center (GitHub Issues): https://github.com/mah-jp/notispam-cleaner/issues
